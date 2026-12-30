@@ -66,7 +66,7 @@ Instant approval keeps the return promise and rebuilds trust without touching de
 A request that passes every limit is approved at once. Failing a limit never means automatic refusal: a person checks it using the same photos.
 
 ```mermaid
-flowchart LR
+flowchart TD
   A[Report the item<br/>and the problem] --> B[Guided photos,<br/>sent only once]
   B --> C{Passes every<br/>limit?}
   C -- yes --> D[Approved instantly:<br/>refund starts, then pickup]
