@@ -1,0 +1,62 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Return flow: concept mock screens</title>
+<style>
+:root{--ink:#17202b;--mute:#5c6673;--line:#dfe3e8;--bg:#f5f6f8;--acc:#2348c7;--tint:#e9eefc;--ok:#1d7a55;--okt:#e4f3ec;--am:#8a5200;--amt:#fcf0dc}
+*{box-sizing:border-box;margin:0}body{font-family:Inter,"Segoe UI",Arial,sans-serif;color:var(--ink);background:#fff;padding:36px;width:max-content}
+.row{display:flex;gap:32px}.col{width:360px}.cap{font-size:15px;font-weight:650;margin-bottom:12px}
+.ph{width:360px;height:740px;border:1.5px solid #c4cad2;border-radius:32px;background:var(--bg);overflow:hidden;display:flex;flex-direction:column}
+.top{background:#fff;padding:22px 20px 14px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:12px;font-weight:650;font-size:17px}
+.b{flex:1;padding:16px;display:flex;flex-direction:column;gap:12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px}
+.item{display:flex;gap:12px;align-items:center}.th{width:54px;height:54px;border-radius:10px;background:var(--bg);display:grid;place-items:center;flex:none}
+.n{font-weight:600;font-size:15px}.s{font-size:13px;color:var(--mute);line-height:1.45}.h{font-size:15px;font-weight:650;margin-bottom:8px}
+.opt{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:12px;padding:12px;background:#fff;font-size:15px}
+.opt+.opt{margin-top:8px}.opt.on{border:2px solid var(--acc);background:var(--tint);padding:11px}
+.r{width:20px;height:20px;border-radius:50%;border:2px solid #9aa3ae;flex:none}.on .r{border:6px solid var(--acc)}
+.foot{background:#fff;border-top:1px solid var(--line);padding:14px 16px 24px}.btn{background:var(--acc);color:#fff;border-radius:12px;text-align:center;padding:15px;font-weight:650;font-size:16px}
+.btn.g{background:#fff;color:var(--acc);border:1.5px solid var(--acc)}
+ul{padding-left:18px;font-size:14px;line-height:1.6}.pill{display:inline-block;font-size:13px;font-weight:600;border-radius:8px;padding:4px 9px;background:var(--okt);color:var(--ok);margin-top:6px}
+.shots{display:grid;gap:10px}.shot{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px}
+.pic{width:92px;height:84px;border-radius:10px;background:#e8ebef;display:grid;place-items:center;flex:none}.tick{margin-left:auto;color:var(--ok);flex:none}
+.big{border-radius:16px;padding:18px;display:flex;gap:14px;align-items:flex-start}.big .t{font-size:19px;font-weight:700;line-height:1.25}.big p{font-size:14px;line-height:1.45;margin-top:5px}
+.st{display:flex;gap:12px;font-size:14px;line-height:1.4}.st+.st{margin-top:14px}.dot{width:12px;height:12px;border-radius:50%;margin-top:4px;flex:none;background:var(--acc)}.dot.o{background:#fff;border:2px solid #9aa3ae}
+.note{margin-top:20px;font-size:13px;color:var(--mute)}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<g id="trim" fill="none" stroke="#17202b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M15 13h10l2 6-1 17a3 3 0 0 1-3 3h-6a3 3 0 0 1-3-3l-1-17z"/><path d="M14 13V8h12v5M17 8V5M20 8V5M23 8V5"/><rect x="18" y="22" width="4" height="7" rx="2"/></g>
+<g id="watch" fill="none" stroke="#17202b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="20" cy="21" r="9"/><path d="M15 13l1-8h8l1 8M15 29l1 8h8l1-8M20 16v5l3 2"/></g>
+<path id="back" d="M15 5l-7 7 7 7" fill="none" stroke="#17202b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="ok"><circle cx="12" cy="12" r="11" fill="#1d7a55"/><path d="M7 12.5l3.5 3.5L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+</defs></svg>
+<div class="row">
+<div class="col"><div class="cap">1. Report the problem</div><div class="ph" id="s1"><div class="top"><svg width="24" height="24"><use href="#back"/></svg>Return an item</div><div class="b">
+<div class="card item"><div class="th"><svg width="40" height="42"><use href="#trim"/></svg></div><div><div class="n">Cordless trimmer</div><div class="s">₹349 · Delivered Tue, 29 Dec</div><span class="pill">Return by Tue, 5 Jan</span></div></div>
+<div class="card"><div class="h">What’s wrong with it?</div><div class="opt on"><span class="r"></span>It doesn’t work</div><div class="opt"><span class="r"></span>It arrived damaged</div><div class="opt"><span class="r"></span>It’s the wrong item</div></div>
+<div class="card"><div class="h">Keep these ready for pickup</div><ul><li>The trimmer and its charger</li><li>The tag and box, if you still have them</li></ul><div class="s" style="margin-top:8px">A missing tag or box won’t stop your return.</div></div>
+</div><div class="foot"><div class="btn">Continue to photos</div></div></div></div>
+
+<div class="col"><div class="cap">2. Take guided photos, once</div><div class="ph" id="s2"><div class="top"><svg width="24" height="24"><use href="#back"/></svg>Add 3 photos</div><div class="b">
+<div class="s" style="font-size:14px">You’ll only do this once. If a person needs to check your request, they’ll use these same photos.</div>
+<div class="shots">
+<div class="shot"><div class="pic"><svg width="64" height="68" viewBox="0 0 40 42"><use href="#trim"/></svg></div><div><div class="n">The whole item</div><div class="s">Front side, in good light</div></div><svg class="tick" width="24" height="24"><use href="#ok"/></svg></div>
+<div class="shot"><div class="pic"><svg width="64" height="64" viewBox="0 0 40 40" fill="none" stroke="#17202b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="13" y="10" width="14" height="20" rx="3"/><path d="M17 10V6M23 10V6M20 30v6M16 17l8 7M24 17l-8 7"/></svg></div><div><div class="n">The problem</div><div class="s">Plugged in, with the light off</div></div><svg class="tick" width="24" height="24"><use href="#ok"/></svg></div>
+<div class="shot" style="border:2px solid var(--acc)"><div class="pic" style="background:var(--tint)"><svg width="60" height="60" viewBox="0 0 40 40" fill="none" stroke="#2348c7" stroke-width="2" stroke-linecap="round"><path d="M6 12V7h5M34 12V7h-5M6 28v5h5M34 28v5h-5M12 14v12M16 14v12M19 14v12M24 14v12M28 14v12"/></svg></div><div><div class="n">The serial number</div><div class="s">On the back or the box. Skip if there isn’t one.</div></div></div>
+</div>
+<div class="card s"><b style="color:var(--ink)">Blurry photo?</b> We’ll tell you now, before you submit, so nobody asks you again later.</div>
+</div><div class="foot"><div class="btn">Take photo 3 of 3</div></div></div></div>
+
+<div class="col"><div class="cap">3a. Passes every limit</div><div class="ph" id="s3"><div class="top"><svg width="24" height="24"><use href="#back"/></svg>Return request</div><div class="b">
+<div class="big" style="background:var(--okt)"><svg width="30" height="30" viewBox="0 0 24 24" style="flex:none"><use href="#ok"/></svg><div><div class="t">Your return is approved</div><p>Choose what you’d like next.</p></div></div>
+<div class="card item"><div class="th"><svg width="40" height="42"><use href="#trim"/></svg></div><div><div class="n">Cordless trimmer</div><div class="s">₹349 · Doesn’t work</div></div></div>
+<div><div class="opt on" style="align-items:flex-start"><span class="r" style="margin-top:1px"></span><div><div class="n">Refund ₹349</div><div class="s">Starts now, to your original payment method</div></div></div>
+<div class="opt" style="align-items:flex-start"><span class="r" style="margin-top:1px"></span><div><div class="n">Send a replacement</div><div class="s">We’ll bring a new one and collect this one</div></div></div></div>
+<div class="card"><div class="h">Pickup</div><div class="s">A rider will collect the trimmer after your refund starts. Keep the charger with it.</div></div>
+</div><div class="foot"><div class="btn">Start my refund</div></div></div></div>
+
+<div class="col"><div class="cap">3b. Fails a limit, so a person checks</div><div class="ph" id="s4"><div class="top"><svg width="24" height="24"><use href="#back"/></svg>Return request</div><div class="b">
+<div class="big" style="background:var(--amt)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#8a5200" stroke-width="2.2" stroke-linecap="round" style="flex:none"><circle cx="12" cy="12" r="10"/><path d="M12 6.5V12l3.5 2"/></svg><div><div class="t">You’ll have an answer by Thu, 5:10 PM</div><p>This request needs a quick check by a person.</p></div></div>
+<div class="card item"><div class="th"><svg width="40" height="42"><use href="#watch"/></svg></div><div><div class="n">Wrist watch</div><div class="s">₹1,299 · Arrived damaged</div></div></div>
+<div class="card"><div class="st"><span class="dot"></span><div><b>Request sent</b><div class="s">Wed, 5:10 PM, with 3 photos</div></div></div><div class="st"><span class="dot o"></span><div><b>A person decides</b><div class="s">By Thu, 5:10 PM</div></div></div><div class="st"><span class="dot o"></span><div><b>If approved: pickup, then refund</b><div class="s">Or choose a replacement</div></div></div></div>
+<div class="card s"><b style="color:var(--ink)">Nothing more to send.</b> We already have your photos. If we can’t approve it, we’ll tell you why, and you can ask for a second look.</div>
+</div><div class="foot"><div class="btn g">Tell me when it’s decided</div></div></div></div>
+</div><div class="note">Concept mock for a student project, with made-up items and prices. Not connected to Blinkit and not based on its design.</div>
+</body></html>

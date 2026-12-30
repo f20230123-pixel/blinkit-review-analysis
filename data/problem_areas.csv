@@ -1,0 +1,4 @@
+problem_area,themes,reviews,one_star_pct
+"A. Bad or missing item, and no fix",bad_item + missing_wrong_item + return_refused + refund_not_received,369,94
+B. Cost,extra_fees + high_prices_offers,207,68
+C. Delivery,late_delivery + delivery_partner_location + order_not_delivered,181,82

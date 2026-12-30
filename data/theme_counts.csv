@@ -1,0 +1,15 @@
+theme,main,second,mentions,main_pct,mentions_pct,one_star_pct
+return_refused,155,11,166,15.5,16.6,95.0
+extra_fees,133,23,156,13.3,15.6,71.0
+bad_item,100,95,195,10.0,19.5,89.0
+late_delivery,91,18,109,9.1,10.9,74.0
+high_prices_offers,74,25,99,7.4,9.9,62.0
+refund_not_received,71,16,87,7.1,8.7,96.0
+customer_support,57,89,146,5.7,14.6,89.0
+delivery_partner_location,55,29,84,5.5,8.4,87.0
+not_available,52,8,60,5.2,6.0,69.0
+payment_problem,46,21,67,4.6,6.7,76.0
+unclear,45,0,45,4.5,4.5,62.0
+missing_wrong_item,43,31,74,4.3,7.4,98.0
+other,43,2,45,4.3,4.5,70.0
+order_not_delivered,35,25,60,3.5,6.0,97.0
