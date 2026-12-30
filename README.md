@@ -42,7 +42,7 @@ I scored six fixes with RICE. The packing checklist came first (33) and instant 
 
 1. **Collected:** 5,845 reviews with 1–3 stars, from Nov 30 to Dec 24, 2026. After removing duplicates and reviews under 5 words, 3,392 were left, and I sampled 1,000 at random.
 2. **Built the themes:** I read 40 reviews, grouped the complaints and fixed 14 themes.
-3. **Labelled by hand:** I labelled 50 other reviews before running the AI.
+3. **Labelled by hand:** I labelled 50 other reviews before running Gemini.
 4. **Tagged:** Gemini 3.5 Flash-Lite gave each of the 1,000 reviews a main theme and an optional second theme.
 5. **Checked:** Gemini's main theme matched my label on 38 of 50 reviews (76%), or 41 of 50 (82%) counting its second theme. Always guessing the most common theme would get 22%.
 
@@ -53,11 +53,9 @@ I scored six fixes with RICE. The packing checklist came first (33) and instant 
 - Reach for the smaller fixes comes from reading and matching review text, so it is approximate. Impact, confidence and effort are my estimates.
 - ₹500, 3 returns and 24 hours are starting assumptions to test, not Blinkit figures.
 
-## How AI was used
+## AI use
 
-- **Gemini** tagged the reviews.
-- **Claude** helped with code, the six-fix scoring, drafting the PRD and this page, and building the mock screens. Before the Gemini run, it also suggested rechecking some labels, and I changed 4 of the 50 from "unclear".
-- I labelled the reviews, and chose the problem area, the fix and the main metric.
+Gemini tagged the reviews. Claude helped with the code, scoring, PRD draft and mock screens. The labels and final choices are mine.
 
 ## Files
 
